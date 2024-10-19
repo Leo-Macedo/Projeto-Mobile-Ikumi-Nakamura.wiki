@@ -9,6 +9,7 @@ Desde a infância, Ikumi tinha uma forte conexão com o universo do terror, alim
 
 No entanto, sua vida tomou um rumo difícil quando seu pai faleceu em um acidente de motocicleta durante seu tempo na universidade. Essa tragédia apenas reforçou sua determinação de seguir uma carreira na Capcom. Para isso, Ikumi frequentou uma escola de arte em Tóquio e, posteriormente, estudou design de jogos na Amusement Media Academy.
 
+
 ## Empresas
 ### Capcom
 Após se candidatar duas vezes, Ikumi Nakamura foi contratada pela Capcom em 2004. Ela se juntou ao Clover Studio, onde teve a oportunidade de criar a arte de fundo para Ōkami (2006), um jogo que se tornaria um clássico e a colocaria no mapa da indústria de jogos.
@@ -53,3 +54,5 @@ Ikumi foi diretora criativa inicial de Ghostwire: Tokyo, um jogo que se passa em
 ### Gungrave GORE (2022)
 Em Gungrave GORE, Ikumi atuou como consultora de arte, contribuindo para o design visual de um jogo de ação que combina tiroteio frenético com uma narrativa envolvente. O jogo segue Grave, que deve enfrentar inimigos em um mundo distópico. A experiência de Ikumi foi vital para garantir que a estética do jogo fosse atraente e coesa, refletindo a intensidade da ação.
 
+## Referências
+https://en.wikipedia.org/wiki/Ikumi_Nakamura
