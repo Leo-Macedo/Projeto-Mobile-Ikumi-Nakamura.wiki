@@ -1,7 +1,9 @@
 # Protótipo
 
 ## Home Page
-Na Home Page utilizaremos
+![image](https://github.com/user-attachments/assets/27fc7c30-6407-40df-a2f8-56d2aa910aec)<br>
+
+Na Home Page utilizaremos os widgets:
 * Scaffold: Criar a estrutura básica da interface do usuário.
 * Stack: Empilhar widgets uns sobre os outros.
 * SizedBox: Definir um tamanho específico para um widget (neste caso, a altura da tela).
@@ -11,4 +13,46 @@ Na Home Page utilizaremos
 * Column: Organizar widgets em uma coluna vertical.
 * Text: Exibir o título com o nome Ikumi Nakamura.
 * ElevatedButton: Um botão elevado para navegar entre as telas.<br><br>
-Nessa tela utilizaremos a classe botão para instanciar os botões com os atributos nome, icon e rota.
+Nessa tela utilizaremos a classe botão para instanciar os botões com os atributos: nome, icon e rota.
+
+## História, Jogos, Empresas Page
+![Design sem nome (9)](https://github.com/user-attachments/assets/7e575967-1e7c-4873-8867-df2a3463bc5c)<br>
+Nessas 3 telas utilizaremos o mesmo modelo, os widgets:
+* Scaffold: Criar a estrutura básica da interface do usuário.
+* AppBar: Barra de aplicativo na parte superior da tela, contendo o ícone e titulo da tela e uma seta para voltar a home page.
+* Row: Organizar os ícones e o texto horizontalmente.
+* Icon: Exiber o ícone.
+* Text: Exibir o texto na tela.
+* Stack: Empilhar widgets uns sobre os outros.
+* SizedBox: Definir um tamanho específico para um widget (neste caso, a altura da tela).
+* Image.asset: Exibir as imagens.
+* Container: Será utilizado para aplicar padding, margens, e estilização. E um container de fundo para adicionar cor.
+* Padding: Adicionar espaço ao redor de um widget.
+* ListView: Criar uma lista de widgets que rolam.
+* Column: Organizar widgets verticalmente.
+* Center: Centralizar um widget dentro de seu espaço disponível.
+* Padding: Adicionar preenchimento ao redor do texto.<br><br>
+Utilizaremos a classe conteúdo para instanciar os conteúdos presentes, com os atributos: título, texto e img.
+
+## Link Page
+![image](https://github.com/user-attachments/assets/93cfdcdf-dbbe-4f7f-96a7-c0103b4e4052)<br>
+
+Na Link Page utilizaremos os widgets:
+* Scaffold: Criar a estrutura básica da interface do usuário.
+* AppBar: Barra de aplicativo na parte superior da tela, contendo o ícone e titulo da tela e uma seta para voltar a home page.
+* Row: Organizar os ícones e o texto horizontalmente.
+* Icon: Exibir o ícone do link.
+* SizedBox: Criar espaço fixo entre widgets.
+* Text: Exibir texto na tela.
+* Stack: Empilhar widgets uns sobre os outros.
+* Container: Será utilizado para aplicar padding, margens, e estilização. E um container de fundo para adicionar cor.
+* Column: Organiza widgets filhos verticalmente.
+* ListView: Cria uma lista rolável de widgets.
+* ElevatedButton: Botão que se destaca, usado para abrir links.
+* Image.asset: Usado dentro do botão para mostrar a imagem associada ao link.
+* Row: Usado dentro do botão para organizar a imagem e o texto horizontalmente.<br><br>
+Utilizaremos a classe Link para instanciar todos os link da tela, com os atributos: titulo, img e url.
+
+## Protótipo completo
+![Design sem nome (10)](https://github.com/user-attachments/assets/ecb308b1-5628-478d-b651-83be90bce031)
+
