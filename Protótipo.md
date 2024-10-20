@@ -10,5 +10,5 @@ Na Home Page utilizaremos
 * ListView: Criar uma lista rolável de widgets.
 * Column: Organizar widgets em uma coluna vertical.
 * Text: Exibir o título com o nome Ikumi Nakamura.
-* ElevatedButton: Um botão elevado para navegar entre as telas.
+* ElevatedButton: Um botão elevado para navegar entre as telas.<br><br>
 Nessa tela utilizaremos a classe botão para instanciar os botões com os atributos nome, icon e rota.
