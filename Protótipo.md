@@ -57,5 +57,4 @@ Na Link Page utilizaremos os widgets:
 Utilizaremos a classe Link para instanciar todos os link da tela, com os atributos: titulo, img, tipo e url.
 
 ## Protótipo completo
-![Design sem nome (10)](https://github.com/user-attachments/assets/ecb308b1-5628-478d-b651-83be90bce031)
-
+![Design sem nome (11)](https://github.com/user-attachments/assets/356925e9-1c72-4f46-8f5c-997ab41c4bb7)
