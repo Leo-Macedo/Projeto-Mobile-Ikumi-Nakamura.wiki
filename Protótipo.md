@@ -13,11 +13,12 @@ Na Home Page utilizaremos os widgets:
 * Column: Organizar widgets em uma coluna vertical.
 * Text: Exibir o título com o nome Ikumi Nakamura.
 * ElevatedButton: Um botão elevado para navegar entre as telas.<br><br>
-Nessa tela utilizaremos a classe botão para instanciar os botões com os atributos: nome, icon e rota.
+Nessa tela utilizaremos a classe link para instanciar os botões com os atributos: nome, img e rota.
 
 ## História, Jogos, Empresas Page
-![Design sem nome (9)](https://github.com/user-attachments/assets/7e575967-1e7c-4873-8867-df2a3463bc5c)<br>
-Nessas 3 telas utilizaremos o mesmo modelo, os widgets:
+![Design sem nome](https://github.com/user-attachments/assets/8419e0f4-f4f9-4d13-bb9e-d414187fe85f)<br>
+
+Nessas 3 telas utilizaremos o mesmos widgets:
 * Scaffold: Criar a estrutura básica da interface do usuário.
 * AppBar: Barra de aplicativo na parte superior da tela, contendo o ícone e titulo da tela e uma seta para voltar a home page.
 * Row: Organizar os ícones e o texto horizontalmente.
@@ -32,7 +33,9 @@ Nessas 3 telas utilizaremos o mesmo modelo, os widgets:
 * Column: Organizar widgets verticalmente.
 * Center: Centralizar um widget dentro de seu espaço disponível.
 * Padding: Adicionar preenchimento ao redor do texto.<br><br>
-Utilizaremos a classe conteúdo para instanciar os conteúdos presentes, com os atributos: título, texto e img.
+Utilizaremos as classes artista para instanciar os conteúdos do artista, com os atributos: título, nome, nascimento, descrição e img.<br>
+Classe jogo com os atributos: nome, img, ano, descrição e participação.<br>
+Classe empresa com os atributos: nome, fundação, descrição, img e jogo[].
 
 ## Link Page
 ![image](https://github.com/user-attachments/assets/93cfdcdf-dbbe-4f7f-96a7-c0103b4e4052)<br>
