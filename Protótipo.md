@@ -13,7 +13,7 @@ Na Home Page utilizaremos os widgets:
 * Column: Organizar widgets em uma coluna vertical.
 * Text: Exibir o título com o nome Ikumi Nakamura.
 * ElevatedButton: Um botão elevado para navegar entre as telas.<br><br>
-Nessa tela utilizaremos a classe link para instanciar os botões com os atributos: nome, img e rota.
+Nessa tela utilizaremos a classe link para instanciar os botões com os atributos: titulo, img, url e tipo.
 
 ## História, Jogos, Empresas Page
 ![Design sem nome](https://github.com/user-attachments/assets/8419e0f4-f4f9-4d13-bb9e-d414187fe85f)<br>
@@ -54,7 +54,7 @@ Na Link Page utilizaremos os widgets:
 * ElevatedButton: Botão que se destaca, usado para abrir links.
 * Image.asset: Usado dentro do botão para mostrar a imagem associada ao link.
 * Row: Usado dentro do botão para organizar a imagem e o texto horizontalmente.<br><br>
-Utilizaremos a classe Link para instanciar todos os link da tela, com os atributos: titulo, img e url.
+Utilizaremos a classe Link para instanciar todos os link da tela, com os atributos: titulo, img, tipo e url.
 
 ## Protótipo completo
 ![Design sem nome (10)](https://github.com/user-attachments/assets/ecb308b1-5628-478d-b651-83be90bce031)
