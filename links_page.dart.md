@@ -177,4 +177,4 @@ List<Link> links = [
 
 ```
 <br>
-Os dados de cada empresa são armazenados em instâncias da classe Empresa, que organiza atributos como nome, img, descricao, fundação e jogo. Esses objetos são passados ao EmpresasWidget no ListView.builder, permitindo uma exibição padronizada das empresas.
+A classe Link é usada para definir os links que aparecerão nos botões. Cada Link tem um título, uma imagem de ícone, uma URL e um tipo que indica se o link é interno ou externo. Na LinkPage, uma lista de objetos Link chamada links é passada para o ListView.builder, que cria dinamicamente os links. Quando o usuário clica em um botão, o método navegar é chamado, e a navegação é tratada com base no tipo de link, nesse caso todos direcionam para os sites.
