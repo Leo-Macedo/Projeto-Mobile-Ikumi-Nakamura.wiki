@@ -1,7 +1,8 @@
-# JogoPage.dart
+# jogo_page.dart
 Essa página mostra os jogos em que Ikumi participou e sua descrição.<br><br>
 
-// img
+![s (4)](https://github.com/user-attachments/assets/494a5e44-ba16-4d88-a047-9a0b4cde1a62)
+
 
 ## Estrutura da tela
 
