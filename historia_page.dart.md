@@ -1,4 +1,4 @@
-# HistoriaPage.dart
+# historia_page.dart
 Essa página mostra todos os detalhes da história de Ikumi Nakamura.<br> <br>
 ![s (2)](https://github.com/user-attachments/assets/67cac039-d38e-4354-862b-c8eccd5ea7a9)
 
