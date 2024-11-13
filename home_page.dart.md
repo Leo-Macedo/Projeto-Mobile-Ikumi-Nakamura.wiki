@@ -1,4 +1,4 @@
-# HomePage.dart
+# home_page.dart
 Essa é a tela inicial do app, ela contém botões que navega para as outras telas. 
 <br> <br>
 ![image](https://github.com/user-attachments/assets/65138926-e840-4e72-8ade-8edf5a30c7af)
