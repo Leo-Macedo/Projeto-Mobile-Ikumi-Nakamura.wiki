@@ -8,7 +8,7 @@
 - <a href="https://github.com/Leo-Macedo/Projeto-Mobile-Ikumi-Nakamura/wiki/empresas_page.dart"> empresas_page.dart </a>
 - <a href="https://github.com/Leo-Macedo/Projeto-Mobile-Ikumi-Nakamura/wiki/links_page.dart"> links_page.dart </a>
 <br><br>
-# Vídeo da execucação do App
+# Vídeo da executação do App
 
 https://github.com/user-attachments/assets/1fb33a7f-c904-4609-bd9f-7f163d6a6fff
 
