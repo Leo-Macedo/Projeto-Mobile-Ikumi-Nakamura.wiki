@@ -12,5 +12,7 @@
 
 https://github.com/user-attachments/assets/1fb33a7f-c904-4609-bd9f-7f163d6a6fff
 
+## Link da execução do projeto
 
+- <a href="https://zu3k06dxu3l0.zapp.page/#/"> Aplicativo </a>
 
